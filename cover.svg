@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#eef0f2"/><stop offset="1" stop-color="#dbe1e8"/></linearGradient>
+<linearGradient id="car" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a414d"/><stop offset=".5" stop-color="#23272f"/><stop offset="1" stop-color="#101318"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#38bdf8" stop-opacity=".4"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect x="70" y="60" width="1060" height="470" rx="28" fill="#ffffff" stroke="#cfd6df" stroke-width="2"/>
+<circle cx="112" cy="98" r="8" fill="#f87171"/><circle cx="140" cy="98" r="8" fill="#fbbf24"/><circle cx="168" cy="98" r="8" fill="#34d399"/>
+<rect x="196" y="84" width="330" height="28" rx="14" fill="#f2f4f6" stroke="#dde2e8"/>
+<text x="216" y="103" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#565f6b">veloce-colecao-autos · vitrine conceito</text>
+<rect x="912" y="80" width="178" height="36" rx="18" fill="#14171c"/>
+<text x="1001" y="104" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="800" letter-spacing="2" fill="#ffffff">CONCEITO · NOVO</text>
+<line x1="70" y1="130" x2="1130" y2="130" stroke="#dde2e8" stroke-width="2"/>
+<ellipse cx="600" cy="430" rx="360" ry="58" fill="url(#glow)"/>
+<ellipse cx="600" cy="438" rx="300" ry="40" fill="none" stroke="#94a3b8" stroke-width="3" opacity=".65"/>
+<ellipse cx="600" cy="438" rx="300" ry="40" fill="#e8edf2" opacity=".55"/>
+<g transform="translate(240,168) scale(1.0)">
+<path d="M38 214 C56 186 118 172 192 164 C242 116 302 90 384 90 C462 90 524 126 578 158 C642 166 682 184 690 204 C693 222 680 233 648 235 L612 237 A64 64 0 0 0 484 237 L240 237 A64 64 0 0 0 112 237 L64 235 C44 234 34 228 38 214 Z" fill="url(#car)"/>
+<path d="M258 156 C294 117 338 104 386 104 C434 104 476 125 516 154 C440 146 340 148 258 156 Z" fill="#aebfd2" opacity=".9"/>
+<path d="M120 196 C260 178 480 176 640 196" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-width="3" stroke-linecap="round"/>
+<path d="M646 192 q34 4 40 14 q-20 6 -42 2 Z" fill="#e0f2fe"/>
+<circle cx="176" cy="234" r="47" fill="#14171c" stroke="#2e343e" stroke-width="4"/>
+<circle cx="176" cy="234" r="30" fill="none" stroke="#c9d1db" stroke-width="7" stroke-dasharray="14 24"/>
+<circle cx="176" cy="234" r="10" fill="#c9d1db"/>
+<circle cx="548" cy="234" r="47" fill="#14171c" stroke="#2e343e" stroke-width="4"/>
+<circle cx="548" cy="234" r="30" fill="none" stroke="#c9d1db" stroke-width="7" stroke-dasharray="14 24"/>
+<circle cx="548" cy="234" r="10" fill="#c9d1db"/>
+</g>
+<text x="600" y="512" text-anchor="middle" font-family="Sora,Inter,Arial,sans-serif" font-size="46" font-weight="800" letter-spacing="-1" fill="#14171c">Veloce Coleção Autos</text>
+<text x="600" y="552" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="600" fill="#565f6b">Dashboard-vitrine conceito · palco circular · configurador e comparador demo</text>
+<text x="600" y="592" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" fill="#8a94a2">Estúdio Rick Digital — Sites que Vendem</text>
+</svg>
